@@ -1,0 +1,241 @@
+/**
+ * Haber RSS - Admin Styles
+ * Kurumsal renkler
+ */
+
+/* Font Face - Futura PT W02 Book */
+@font-face {
+	font-family: 'Futura PT W02 Book';
+	src: url('/font/futura-pt-w02-book.woff2') format('woff2'),
+		 url('/font/futura-pt-w02-book.woff') format('woff'),
+		 url('/font/futura-pt-w02-book.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root {
+	--haber-admin-primary: #0033A1;
+	--haber-admin-primary-dark: #002a85;
+	--haber-admin-radius: 0.3rem;
+}
+
+.haber-rss-admin {
+	max-width: 1200px;
+}
+
+.haber-rss-admin h1 {
+	font-size: 26px;
+	font-weight: 600;
+	color: #111827;
+	margin-bottom: 20px;
+}
+
+.haber-rss-admin .haber-rss-card {
+	background: #ffffff;
+	border: 1px solid #e3e7f4;
+	border-radius: var(--haber-admin-radius);
+	padding: 24px;
+	margin-bottom: 20px;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.haber-rss-admin .haber-rss-card h2 {
+	margin-top: 0;
+	padding-bottom: 14px;
+	border-bottom: 1px solid #e3e7f4;
+	font-size: 16px;
+	color: #111827;
+}
+
+.haber-rss-admin .haber-rss-card h3 {
+	font-size: 14px;
+	color: #374151;
+	margin-top: 20px;
+}
+
+/* Kaynak Seçimi */
+.haber-rss-admin .kaynak-label {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: var(--haber-admin-radius);
+	font-weight: 600;
+	margin-right: 10px;
+	font-size: 12px;
+}
+
+.haber-rss-admin .kaynak-label.ntv {
+	background: #ff6b00;
+	color: #ffffff;
+}
+
+.haber-rss-admin .kaynak-label.cnn {
+	background: #cc0000;
+	color: #ffffff;
+}
+
+.haber-rss-admin .kaynak-label.karisik {
+	background: var(--haber-admin-primary);
+	color: #ffffff;
+}
+
+.haber-rss-admin .kaynak-url {
+	display: inline-block;
+	font-size: 10px;
+	color: #6b7280;
+	font-family: 'Consolas', 'Monaco', monospace;
+	background: #f3f4f6;
+	padding: 2px 6px;
+	border-radius: var(--haber-admin-radius);
+	margin-left: 8px;
+}
+
+.haber-rss-admin .kaynak-desc {
+	display: block;
+	font-size: 11px;
+	color: #6b7280;
+	margin-top: 4px;
+	margin-left: 24px;
+}
+
+/* Radio Buttons */
+.haber-rss-admin fieldset label {
+	display: block;
+	padding: 10px 14px;
+	background: #f9fafb;
+	border-radius: var(--haber-admin-radius);
+	margin-bottom: 10px;
+	border: 2px solid transparent;
+	transition: all 0.2s ease;
+	cursor: pointer;
+}
+
+.haber-rss-admin fieldset label:hover {
+	background: #f3f4f6;
+	border-color: #d1d5db;
+}
+
+.haber-rss-admin fieldset input[type="radio"]:checked + .kaynak-label {
+	box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Table */
+.haber-rss-admin .form-table th {
+	font-weight: 600;
+	color: #374151;
+	padding-top: 16px;
+	font-size: 13px;
+}
+
+.haber-rss-admin .form-table td {
+	padding-top: 14px;
+}
+
+.haber-rss-admin .form-table input[type="number"] {
+	padding: 6px 10px;
+	border-radius: var(--haber-admin-radius);
+	border: 1px solid #d1d5db;
+	font-size: 13px;
+}
+
+.haber-rss-admin .form-table .description {
+	color: #6b7280;
+	font-size: 12px;
+	margin-top: 4px;
+}
+
+/* Shortcode Example */
+.haber-rss-admin .shortcode-example {
+	display: block;
+	padding: 14px 18px;
+	background: var(--haber-admin-primary);
+	color: #ffffff;
+	font-size: 14px;
+	border-radius: var(--haber-admin-radius);
+	margin: 14px 0;
+	font-family: 'Consolas', monospace;
+	letter-spacing: 0.3px;
+}
+
+/* Shortcode Params Table */
+.haber-rss-admin .shortcode-params {
+	margin-top: 14px;
+	border-radius: var(--haber-admin-radius);
+	overflow: hidden;
+	border: 1px solid #e3e7f4;
+}
+
+.haber-rss-admin .shortcode-params th {
+	background: #f9fafb;
+	font-weight: 600;
+	text-align: left;
+	font-size: 12px;
+	color: #374151;
+}
+
+.haber-rss-admin .shortcode-params td,
+.haber-rss-admin .shortcode-params th {
+	padding: 10px 14px;
+	border-bottom: 1px solid #e3e7f4;
+}
+
+.haber-rss-admin .shortcode-params tbody tr:last-child td {
+	border-bottom: none;
+}
+
+.haber-rss-admin .shortcode-params code {
+	background: #e5e7eb;
+	padding: 2px 6px;
+	border-radius: var(--haber-admin-radius);
+	font-size: 11px;
+	font-family: 'Consolas', 'Monaco', monospace;
+}
+
+/* Preview Card */
+.haber-rss-admin .preview-card {
+	background: #f9fafb;
+}
+
+.haber-rss-admin .haber-rss-preview {
+	max-width: 450px;
+	margin: 16px auto 0;
+}
+
+/* Submit Button */
+.haber-rss-admin .submit input[type="submit"] {
+	background: var(--haber-admin-primary);
+	border: none;
+	padding: 10px 24px;
+	font-size: 13px;
+	font-weight: 600;
+	border-radius: var(--haber-admin-radius);
+	box-shadow: 0 2px 8px rgba(25, 70, 141, 0.3);
+	transition: all 0.2s ease;
+}
+
+.haber-rss-admin .submit input[type="submit"]:hover {
+	background: var(--haber-admin-primary-dark);
+	box-shadow: 0 4px 12px rgba(25, 70, 141, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+	.haber-rss-admin .haber-rss-card {
+		padding: 16px;
+	}
+	
+	.haber-rss-admin .kaynak-url {
+		display: block;
+		margin-left: 24px;
+		margin-top: 4px;
+	}
+	
+	.haber-rss-admin .shortcode-params {
+		font-size: 11px;
+	}
+	
+	.haber-rss-admin .shortcode-params td,
+	.haber-rss-admin .shortcode-params th {
+		padding: 8px 10px;
+	}
+}
